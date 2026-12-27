@@ -1,0 +1,11 @@
+name: AiNpc
+version: '1.0'
+main: ainpc.AiNpc
+api-version: '1.21'
+commands:
+  ainpc:
+    usage: /ainpc spawn|remove
+    permission: ainpc.admin
+permissions:
+  ainpc.admin:
+    default: op
